@@ -1,5 +1,20 @@
+# Custom key-to-function-key mappings:
+# Ctrl+Tab             -> F5
+# Ctrl+Shift+Tab       -> F6
+# Ctrl+Enter           -> F9
+# Ctrl+Shift+Enter     -> F10
+# Ctrl+Shift+Backspace -> F3
+# Ctrl+,               -> F7
+# Ctrl+;               -> F8
+# Ctrl+I               -> F11
+# Ctrl+Shift+H         -> F1
+# Ctrl+Shift+J         -> F2
+# Ctrl+Shift+K         -> F4
+# Ctrl+Shift+L         -> F12
+
 [window]
 dimensions = { columns = 100, lines = 40 }
+decorations = "None"
 
 [font]
 size = 9
@@ -50,3 +65,23 @@ chars = "\u001b[19~"
 key = "I"
 mods = "Control"
 chars = "\u001b[23~"
+
+[[keyboard.bindings]]
+key = "H"
+mods = "Control|Shift"
+chars = "\u001bOP"
+
+[[keyboard.bindings]]
+key = "J"
+mods = "Control|Shift"
+chars = "\u001bOQ"
+
+[[keyboard.bindings]]
+key = "K"
+mods = "Control|Shift"
+chars = "\u001bOS"
+
+[[keyboard.bindings]]
+key = "L"
+mods = "Control|Shift"
+chars = "\u001b[24~"

@@ -42,6 +42,10 @@
   margin: 0 3px;
   border-radius: 5px;
 }
+.notifications {
+  background-color: #b8860b;
+  border: 1px solid #ffd700;
+}
 .widget .label,
 .widget .icon,
 .group .grouper-button {
