@@ -30,7 +30,7 @@ window_effects:
   focused_window:
     border:
       enabled: true
-      color: '#ffffff'
+      color: '#0000ff'
 
     corner_style:
       enabled: true
@@ -38,13 +38,12 @@ window_effects:
 
   other_windows:
     border:
-      enabled: true
+      enabled: false
       color: '#000000'
 
     corner_style:
       enabled: true
       style: 'square'
-
 
 window_behavior:
   initial_state: 'tiling'
@@ -202,13 +201,13 @@ keybindings:
   - commands: ['move --direction down']
     bindings: ['alt+shift+j']
 
-  - commands: ['resize --width -200']
+  - commands: ['resize --width -100']
     bindings: ['alt+oem_minus', 'alt+1']
-  - commands: ['resize --width +200']
+  - commands: ['resize --width +100']
     bindings: ['alt+oem_plus']
-  - commands: ['resize --height -200']
+  - commands: ['resize --height -100']
     bindings: ['alt+shift+oem_minus', 'alt+shift+1']
-  - commands: ['resize --height +200']
+  - commands: ['resize --height +100']
     bindings: ['alt+shift+oem_plus']
 
   - commands: ['focus --next-active-workspace-on-monitor']
@@ -224,6 +223,8 @@ keybindings:
   - commands: ['toggle-scratchpad']
     bindings: ['alt+space']
 
+  - commands: ['move-workspace-to-next-monitor']
+    bindings: ['alt+enter']
   - commands: ['swap-workspace-with-next-monitor']
     bindings: ['alt+shift+enter']
 

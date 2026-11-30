@@ -4,6 +4,13 @@ pane_frames false
 disable_tips true
 show_startup_tips false
 scrollback_editor "nvim -c autocmd\\ VimEnter\\ *\\ norm!\\ G -c set\\ ls=0\\ nonu\\ stal=0"
+on_force_close "quit"
+
+ui {
+    pane_frames {
+        hide_session_name true
+    }
+}
 keybinds clear-defaults=true {
   renametab {
     bind "esc" { UndoRenameTab; SwitchToMode "normal"; }
@@ -16,15 +23,20 @@ keybinds clear-defaults=true {
     bind "Ctrl v" { Run "zsh" { close_on_exit true; name ""; direction "Right"; }; SwitchToMode "normal"; }
     bind "Ctrl r" { SwitchToMode "renametab"; TabNameInput 0; }
     bind "Ctrl t" { NewTab; SwitchToMode "normal"; }
-    bind "Ctrl f" { ToggleFocusFullscreen; SwitchToMode "normal"; }
+    bind "Ctrl f" { ToggleFocusNoUiFullscreen; SwitchToMode "normal"; }
     bind "Ctrl q" { CloseFocus; SwitchToMode "normal"; }
     bind "Ctrl a" { EditScrollback; }
+    bind "Ctrl space" { NextSwapLayout; SwitchToMode "normal"; }
   }
   shared_among "normal" "locked" {
+    bind "Ctrl space" { SwitchToMode "tmux"; }
     bind "F7" { GoToPreviousTab; SwitchToMode "normal"; }
     bind "F8" { GoToNextTab; SwitchToMode "normal"; }
-    bind "Ctrl space" { SwitchToMode "tmux"; }
     bind "F3" { ToggleFloatingPanes; }
+    bind "F1" { MovePane "Left"; }
+    bind "F2" { MovePane "Down"; }
+    bind "F4" { MovePane "Up"; }
+    bind "F12" { MovePane "Right"; }
   }
   normal {
     bind "Ctrl h" { MoveFocus "Left"; }
