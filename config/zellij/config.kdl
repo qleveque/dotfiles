@@ -1,4 +1,4 @@
-theme "blade-runner"
+theme "ao"
 default_layout "layout"
 pane_frames false
 disable_tips true

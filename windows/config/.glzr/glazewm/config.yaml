@@ -103,10 +103,6 @@ window_rules:
       - window_title: { regex: 'Appel vocal.*' }
       - window_process: { equals: 'vncviewer' }
 
-  - commands: ['move --workspace 2_else']
-    match:
-      - window_title: { regex: 'Developer Tools .*' }
-
   - commands: ['move --workspace 5_send']
     match:
       - window_process: { equals: 'ms-teams' }
